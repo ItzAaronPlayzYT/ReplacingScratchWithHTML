@@ -32,4 +32,4 @@ def hide_data(image_path, secret_hex, output_path):
 
 # Usage
 # hide_data('input.png', '48656c6c6f', 'output.png')
-hide_data('input.png', '5665727920436f6e666964656e742c4d756368204265747465722C576f7721','output.png');
+hide_data('Untitled design - 1.PNG', '5665727920436f6e666964656e742c4d756368204265747465722C576f7721','output.png');
